@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMS - Settings</title>
+    <!-- CSS CONNECT: ../static/css/settings.css -->
+    <link rel="stylesheet" href="../static/css/settings.css">
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- TOP HEADER BAR -->
+    <header class="top-header">
+        <div class="header-text">Employee Management System</div>
+    </header>
+
+    <!-- MAIN LAYOUT -->
+    <div class="layout">
+        <!-- LEFT SIDEBAR -->
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-users"></i> EMS
+            </div>
+            <ul class="nav-menu">
+                <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+                <li><a href="employees.html"><i class="fa-solid fa-users"></i> Employees</a></li>
+                <li><a href="departments.html"><i class="fa-solid fa-building"></i> Departments</a></li>
+                <li><a href="attendance.html"><i class="fa-solid fa-calendar-check"></i> Attendance</a></li>
+                <li><a href="#" class="active"><i class="fa-solid fa-gear"></i> Settings</a></li>
+            </ul>
+            <div class="logout-btn">
+                <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+            </div>
+        </nav>
+
+        <!-- CENTRE CONTENT -->
+        <main class="content">
+            <h1>Settings</h1>
+            <p class="sub-heading">Manage your system settings</p>
+
+            <!-- Settings Container -->
+            <div class="settings-container">
+                <!-- Left Menu Box -->
+                <div class="settings-menu">
+                    <button class="menu-item active" data-tab="profile">
+                        Profile Settings
+                    </button>
+                    <button class="menu-item" data-tab="password">
+                        Change Password
+                    </button>
+                    <button class="menu-item" data-tab="notification">
+                        Notification Settings
+                    </button>
+                    <button class="menu-item" data-tab="system">
+                        System Settings
+                    </button>
+                </div>
+
+                <!-- Right Content Box -->
+                <div class="settings-content">
+                    <!-- Profile Settings Tab -->
+                    <div class="tab-content active" id="profile-tab">
+                        <h3>Profile Settings</h3>
+                        <div class="profile-icon">
+                            <i class="fa-solid fa-circle-user"></i>
+                        </div>
+                        
+                        <form id="profileForm" class="profile-form">
+                            <div class="form-group">
+                                <label for="fullName">Full Name</label>
+                                <input type="text" id="fullName" placeholder="Enter full name" value="M Atchaya">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="Enter email" value="atchu@gmail.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" placeholder="Enter phone" value="9876543210">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="department">Department</label>
+                                <select id="department">
+                                    <option value="">Select department</option>
+                                    <option value="Engineering" selected>Engineering</option>
+                                    <option value="HR">Human Resources</option>
+                                    <option value="Sales">Sales</option>
+                                    <option value="Development">Development</option>
+                                </select>
+                            </div>
+
+                            <button type="submit" class="update-btn">Update Profile</button>
+                        </form>
+                    </div>
+
+                    <!-- Change Password Tab -->
+                    <div class="tab-content" id="password-tab">
+                        <h3>Change Password</h3>
+                        <form id="passwordForm" class="profile-form">
+                            <div class="form-group">
+                                <label for="currentPass">Current Password</label>
+                                <input type="password" id="currentPass" placeholder="Enter current password">
+                            </div>
+                            <div class="form-group">
+                                <label for="newPass">New Password</label>
+                                <input type="password" id="newPass" placeholder="Enter new password">
+                            </div>
+                            <div class="form-group">
+                                <label for="confirmPass">Confirm Password</label>
+                                <input type="password" id="confirmPass" placeholder="Confirm new password">
+                            </div>
+                            <button type="submit" class="update-btn">Update Password</button>
+                        </form>
+                    </div>
+
+                    <!-- Notification Settings Tab -->
+                    <div class="tab-content" id="notification-tab">
+                        <h3>Notification Settings</h3>
+                        <div class="toggle-group">
+                            <label class="toggle-item">
+                                <span>Email Notifications</span>
+                                <input type="checkbox" id="emailNotif" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                            <label class="toggle-item">
+                                <span>SMS Notifications</span>
+                                <input type="checkbox" id="smsNotif">
+                                <span class="toggle-slider"></span>
+                            </label>
+                            <label class="toggle-item">
+                                <span>Push Notifications</span>
+                                <input type="checkbox" id="pushNotif" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                        <button type="button" class="update-btn" id="saveNotif">Save Settings</button>
+                    </div>
+
+                    <!-- System Settings Tab -->
+                    <div class="tab-content" id="system-tab">
+                        <h3>System Settings</h3>
+                        <form id="systemForm" class="profile-form">
+                            <div class="form-group">
+                                <label for="companyName">Company Name</label>
+                                <input type="text" id="companyName" placeholder="Enter company name" value="EMS Corp">
+                            </div>
+                            <div class="form-group">
+                                <label for="timezone">Timezone</label>
+                                <select id="timezone">
+                                    <option value="IST">India Standard Time</option>
+                                    <option value="UTC">UTC</option>
+                                    <option value="EST">Eastern Standard Time</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="update-btn">Save System Settings</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- JS CONNECT: ../static/js/settings.js -->
+    <script src="../static/js/settings.js"></script>
+</body>
+</html>

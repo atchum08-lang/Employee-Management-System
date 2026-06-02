@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMS - Departments</title>
+    <!-- CSS CONNECT: ../static/css/departments.css -->
+    <link rel="stylesheet" href="../static/css/departments.css">
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- TOP HEADER BAR -->
+    <header class="top-header">
+        <div class="header-text">Employee Management System</div>
+    </header>
+
+    <!-- MAIN LAYOUT -->
+    <div class="layout">
+        <!-- LEFT SIDEBAR -->
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-users"></i> EMS
+            </div>
+            <ul class="nav-menu">
+                <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+                <li><a href="employees.html"><i class="fa-solid fa-users"></i> Employees</a></li>
+                <li><a href="#" class="active"><i class="fa-solid fa-building"></i> Departments</a></li>
+                <li><a href="attendance.html"><i class="fa-solid fa-calendar-check"></i> Attendance</a></li>
+                <li><a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+            </ul>
+            <div class="logout-btn">
+                <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+            </div>
+        </nav>
+
+        <!-- CENTRE CONTENT -->
+        <main class="content">
+            <div class="page-header">
+                <div>
+                    <h1>Departments</h1>
+                    <p class="sub-heading">Manage all departments in the organization</p>
+                </div>
+                
+            </div>
+
+            <!-- Row 1: 4 Cards -->
+            <div class="card-row">
+                <div class="card">
+                    <i class="fa-solid fa-building"></i>
+                    <p>Total Departments</p>
+                    <h2 id="totalDept">4</h2>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-user"></i>
+                    <p>Total Employees</p>
+                    <h2 id="totalEmp">120</h2>
+                </div>
+                <div class="card">
+                    <i class="fa-regular fa-folder"></i>
+                    <p>Active Departments</p>
+                    <h2 id="activeDept">3</h2>
+                </div>
+                <div class="card">
+                    <i class="fa-regular fa-folder"></i>
+                    <p>Inactive Departments</p>
+                    <h2 id="inactiveDept">1</h2>
+                </div>
+            </div>
+
+            <!-- Department List Box -->
+            <div class="table-container">
+                <div class="table-header">
+                    <h3>Department list</h3>
+                    <div class="table-actions">
+                        <div class="search-wrapper">
+                            <input type="text" id="searchInput" placeholder="Search Department">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <button class="filter-btn" id="filterBtn">
+                            <i class="fa-solid fa-filter"></i> Filter <i class="fa-solid fa-chevron-up"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Department Table -->
+                <table class="dept-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Department Name</th>
+                            <th>Department Head</th>
+                            <th>Employees</th>
+                            <th>Created On</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="deptTableBody">
+                        <!-- JS la load aagum -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <!-- JS CONNECT: ../static/js/departments.js -->
+    <script src="../static/js/departments.js"></script>
+</body>
+</html>

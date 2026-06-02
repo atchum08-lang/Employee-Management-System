@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMS - Attendance</title>
+    <!-- CSS CONNECT: ../static/css/attendance.css -->
+    <link rel="stylesheet" href="../static/css/attendance.css">
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- TOP HEADER BAR -->
+    <header class="top-header">
+        <div class="header-text">Employee Management System</div>
+    </header>
+
+    <!-- MAIN LAYOUT -->
+    <div class="layout">
+        <!-- LEFT SIDEBAR -->
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-users"></i> EMS
+            </div>
+            <ul class="nav-menu">
+                <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+                <li><a href="employees.html"><i class="fa-solid fa-users"></i> Employees</a></li>
+                <li><a href="departments.html"><i class="fa-solid fa-building"></i> Departments</a></li>
+                <li><a href="#" class="active"><i class="fa-solid fa-calendar-check"></i> Attendance</a></li>
+                <li><a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+            </ul>
+            <div class="logout-btn">
+                <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+            </div>
+        </nav>
+
+        <!-- CENTRE CONTENT -->
+        <main class="content">
+            <h1>Attendance</h1>
+
+            <!-- Row 1: 4 Cards -->
+            <div class="card-row">
+                <div class="card">
+                    <i class="fa-solid fa-users"></i>
+                    <p>Total Employees</p>
+                    <h2 id="totalEmp">120</h2>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-user-check"></i>
+                    <p>Present</p>
+                    <h2 id="presentCount">95</h2>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-user-xmark"></i>
+                    <p>Absent</p>
+                    <h2 id="absentCount">10</h2>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-user"></i>
+                    <p>On Leave</p>
+                    <h2 id="leaveCount">15</h2>
+                </div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-wrapper">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput" placeholder="Search employees">
+            </div>
+
+            <!-- Attendance Table -->
+            <div class="table-container">
+                <table class="att-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Departments</th>
+                            <th>Check In</th>
+                            <th>Check Out</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="attTableBody">
+                        <!-- JS la load aagum -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <!-- JS CONNECT: ../static/js/attendance.js -->
+    <script src="../static/js/attendance.js"></script>
+</body>
+</html>

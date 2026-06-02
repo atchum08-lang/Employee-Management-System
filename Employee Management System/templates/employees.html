@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMS - Employees</title>
+    <!-- CSS CONNECT: ../static/css/employees.css -->
+    <link rel="stylesheet" href="../static/css/employees.css">
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- TOP HEADER BAR -->
+    <header class="top-header">
+        <div class="header-text">Employee Management System</div>
+    </header>
+
+    <!-- MAIN LAYOUT -->
+    <div class="layout">
+        <!-- LEFT SIDEBAR -->
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-users"></i> EMS
+            </div>
+            <ul class="nav-menu">
+                <li><a href="dashboard.html"><i class="fa-solid fa-house"></i> Dashboard</a></li>
+                <li><a href="#" class="active"><i class="fa-solid fa-users"></i> Employees</a></li>
+                <li><a href="departments.html"><i class="fa-solid fa-building"></i> Departments</a></li>
+                <li><a href="attendance.html"><i class="fa-solid fa-calendar-check"></i> Attendance</a></li>
+                <li><a href="settings.html"><i class="fa-solid fa-gear"></i> Settings</a></li>
+            </ul>
+            <div class="logout-btn">
+                <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+            </div>
+        </nav>
+
+        <!-- CENTRE CONTENT -->
+        <main class="content">
+            <h1>Employees</h1>
+            
+            <!-- Search + Add Button -->
+            <div class="action-row">
+                <div class="search-wrapper">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="searchInput" placeholder="Search Employee">
+                </div>
+                <button class="add-btn" id="addEmployeeBtn">
+                    <i class="fa-solid fa-plus"></i> Add Employee
+                </button>
+            </div>
+
+            <!-- Employee Table -->
+            <div class="table-wrapper">
+                <table class="emp-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Department</th>
+                            <th>Designation</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="empTableBody">
+                        <!-- JS la load aagum -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <!-- JS CONNECT: ../static/js/employees.js -->
+    <script src="../static/js/employees.js"></script>
+</body>
+</html>
